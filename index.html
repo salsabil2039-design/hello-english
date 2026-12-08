@@ -1,720 +1,735 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My English Colors 🌸</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --pink-bg:#fff0f6;
-    --pink-soft:#ffd9e8;
-    --pink-mid:#ff9ec5;
-    --pink-strong:#ff6fa5;
-    --pink-deep:#e8558c;
-    --purple:#c9a6ff;
-    --mint:#8fe3c0;
-    --mint-dark:#3fbf8f;
-    --red-soft:#ffb3b3;
-    --red-dark:#e35d5d;
-    --yellow:#ffe27a;
-    --white:#ffffff;
-    --ink:#7a3b58;
-  }
-  *{box-sizing:border-box;}
-  body{
-    margin:0;
-    font-family:'Quicksand',sans-serif;
-    background:
-      radial-gradient(circle at 10% 10%, #ffe3ef 0%, transparent 40%),
-      radial-gradient(circle at 90% 20%, #ffd6ea 0%, transparent 45%),
-      radial-gradient(circle at 50% 90%, #ffe9f3 0%, transparent 50%),
-      var(--pink-bg);
-    color:var(--ink);
-    padding-bottom:60px;
-  }
-  h1,h2,h3{font-family:'Baloo 2',cursive;}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn English Colors</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-  /* HEADER */
-  header{
-    text-align:center;
-    padding:50px 20px 40px;
-    position:relative;
-    overflow:hidden;
-  }
-  .floaties{
-    position:absolute; inset:0; pointer-events:none; font-size:28px;
-  }
-  .floaties span{position:absolute; animation:float 6s ease-in-out infinite;}
-  @keyframes float{
-    0%,100%{transform:translateY(0) rotate(0deg);}
-    50%{transform:translateY(-18px) rotate(10deg);}
-  }
-  header h1{
-    font-size:2.6em;
-    color:var(--pink-deep);
-    margin:0;
-    text-shadow:2px 2px 0 #fff, 4px 4px 0 var(--pink-soft);
-  }
-  header .subtitle{
-    display:inline-block;
-    margin-top:14px;
-    background:var(--white);
-    color:var(--pink-strong);
-    font-weight:700;
-    font-size:1.4em;
-    padding:12px 30px;
-    border-radius:50px;
-    box-shadow:0 6px 0 var(--pink-mid);
-    font-family:'Baloo 2',cursive;
-  }
-  .teacher-tag{
-    margin-top:18px;
-    font-size:1em;
-    color:var(--ink);
-    background:var(--purple);
-    display:inline-block;
-    padding:8px 22px;
-    border-radius:30px;
-    color:#fff;
-    font-weight:600;
-    box-shadow:0 4px 0 #a97fe0;
-  }
+        body {
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
 
-  section{
-    max-width:920px;
-    margin:30px auto;
-    background:var(--white);
-    border-radius:32px;
-    padding:30px 25px;
-    box-shadow:0 10px 0 var(--pink-soft), 0 15px 30px rgba(255,140,180,0.15);
-  }
-  section h2{
-    color:var(--pink-deep);
-    font-size:1.7em;
-    text-align:center;
-    margin-top:0;
-    margin-bottom:20px;
-  }
-  section h2 .badge{
-    display:inline-block;
-    background:var(--pink-strong);
-    color:#fff;
-    border-radius:50%;
-    width:42px;height:42px;
-    line-height:42px;
-    font-size:0.8em;
-    margin-right:10px;
-    box-shadow:0 3px 0 var(--pink-deep);
-  }
-  .intro-text{
-    text-align:center;
-    font-size:1.1em;
-    margin-bottom:20px;
-    color:#a15c7d;
-  }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
 
-  /* VOCAB GRID */
-  .vocab-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(190px,1fr));
-    gap:16px;
-  }
-  .vocab-card{
-    border-radius:22px;
-    padding:16px;
-    text-align:center;
-    background:var(--pink-bg);
-    border:3px solid var(--pink-soft);
-    transition:transform .2s;
-  }
-  .vocab-card:hover{transform:translateY(-6px) scale(1.03);}
-  .swatch{
-    width:60px;height:60px;
-    border-radius:50%;
-    margin:0 auto 10px;
-    border:4px solid #fff;
-    box-shadow:0 3px 8px rgba(0,0,0,0.15);
-  }
-  .vocab-en{font-family:'Baloo 2',cursive; font-size:1.3em; color:var(--pink-deep);}
-  .vocab-fr{font-size:1em; color:#a15c7d; font-weight:600;}
+        h1 {
+            text-align: center;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
 
-  /* BUTTONS - big & cute */
-  .btn{
-    font-family:'Baloo 2',cursive;
-    font-size:1.05em;
-    padding:16px 22px;
-    border:none;
-    border-radius:20px;
-    background:var(--pink-soft);
-    color:var(--pink-deep);
-    cursor:pointer;
-    box-shadow:0 5px 0 var(--pink-mid);
-    transition:transform .1s, box-shadow .1s;
-    margin:6px;
-  }
-  .btn:hover{background:var(--pink-mid); color:#fff;}
-  .btn:active{transform:translateY(4px); box-shadow:0 1px 0 var(--pink-mid);}
-  .btn.selected{background:var(--purple); color:#fff; box-shadow:0 5px 0 #a97fe0;}
-  .btn.correct{background:var(--mint) !important; color:#175c44 !important; box-shadow:0 5px 0 var(--mint-dark) !important;}
-  .btn.wrong{background:var(--red-soft) !important; color:#7a1f1f !important; box-shadow:0 5px 0 var(--red-dark) !important;}
-  .btn.big-check{
-    display:block;
-    margin:24px auto 0;
-    font-size:1.2em;
-    padding:16px 40px;
-    background:var(--pink-strong);
-    color:#fff;
-    box-shadow:0 6px 0 var(--pink-deep);
-  }
-  .btn.big-check:hover{background:var(--pink-deep);}
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
 
-  /* Exercise blocks */
-  .item-block{
-    background:#fff8fb;
-    border:2px dashed var(--pink-soft);
-    border-radius:18px;
-    padding:16px 18px;
-    margin-bottom:18px;
-  }
-  .item-number{
-    display:inline-block;
-    background:var(--pink-deep);
-    color:#fff;
-    font-family:'Baloo 2',cursive;
-    width:30px;height:30px;
-    line-height:30px;
-    text-align:center;
-    border-radius:50%;
-    margin-right:10px;
-    font-size:0.95em;
-  }
-  .options-row{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-    margin-top:10px;
-  }
-  select.blank-select{
-    font-family:'Quicksand',sans-serif;
-    font-size:1em;
-    font-weight:700;
-    padding:8px 14px;
-    border-radius:14px;
-    border:2px solid var(--pink-mid);
-    color:var(--pink-deep);
-    background:#fff;
-  }
-  .sentence{font-size:1.15em; line-height:1.6;}
-  .swatch-btn{
-    width:56px;height:56px;
-    border-radius:16px;
-    border:4px solid #fff;
-    box-shadow:0 4px 0 rgba(0,0,0,0.1);
-    cursor:pointer;
-  }
-  .swatch-btn.correct{border-color:var(--mint-dark); box-shadow:0 0 0 4px var(--mint);}
-  .swatch-btn.wrong{border-color:var(--red-dark); box-shadow:0 0 0 4px var(--red-soft);}
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
 
-  .feedback{
-    margin-top:8px;
-    font-weight:700;
-    min-height:22px;
-  }
-  .feedback.ok{color:var(--mint-dark);}
-  .feedback.no{color:var(--red-dark);}
+        .tab-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background: #f0f0f0;
+            color: #333;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
 
-  .match-columns{
-    display:flex;
-    justify-content:space-between;
-    gap:24px;
-    flex-wrap:wrap;
-  }
-  .match-col{flex:1; min-width:220px;}
-  .match-col h3{text-align:center; color:var(--pink-deep);}
-  .match-btn{width:100%; text-align:left;}
+        .tab-btn.active {
+            background: #ff6b6b;
+            color: white;
+        }
 
-  .scramble-letters{display:flex; gap:8px; flex-wrap:wrap; margin:10px 0;}
-  .scramble-answer{
-    min-height:50px;
-    border:3px solid var(--pink-mid);
-    border-radius:16px;
-    background:#fff;
-    padding:8px;
-    font-family:'Baloo 2',cursive;
-    font-size:1.3em;
-    color:var(--pink-deep);
-    display:flex;
-    align-items:center;
-    gap:6px;
-    flex-wrap:wrap;
-    margin-bottom:8px;
-  }
-  .letter-tile{
-    width:44px;height:44px;
-    border-radius:12px;
-    background:var(--purple);
-    color:#fff;
-    font-family:'Baloo 2',cursive;
-    font-size:1.2em;
-    border:none;
-    cursor:pointer;
-    box-shadow:0 4px 0 #a97fe0;
-  }
-  .letter-tile:disabled{opacity:0.35; cursor:default;}
+        .tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
 
-  .score-box{
-    text-align:center;
-    font-size:1.3em;
-    font-weight:700;
-    color:var(--pink-deep);
-    margin-top:14px;
-  }
-  footer{
-    text-align:center;
-    margin-top:40px;
-    color:#c17ea0;
-    font-weight:600;
-  }
-  .final-banner{
-    text-align:center;
-    background:linear-gradient(135deg, var(--pink-soft), var(--purple));
-    color:#fff;
-    border-radius:30px;
-    padding:30px;
-    font-family:'Baloo 2',cursive;
-    font-size:1.4em;
-    box-shadow:0 8px 0 #d98fc4;
-  }
-  #confetti-msg{margin-top:10px; font-size:0.9em;}
-</style>
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Activity 1: Color Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .color-card {
+            border-radius: 15px;
+            padding: 40px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            min-height: 150px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .color-card:hover {
+            transform: scale(1.08);
+        }
+
+        .color-card .color-name {
+            font-size: 1.3em;
+            margin-top: 15px;
+        }
+
+        .color-card.flipped .color-name {
+            display: none;
+        }
+
+        /* Activity 2: Fill in the blanks */
+        .exercise-item {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .blank-text {
+            font-size: 1.3em;
+            margin: 15px 0;
+            line-height: 2;
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            border: none;
+            border-bottom: 2px solid #ff6b6b;
+            padding: 8px;
+            font-size: 1em;
+            width: 70px;
+            text-align: center;
+            font-weight: bold;
+            font-family: 'Arial', sans-serif;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            background: #fff9e6;
+            border-bottom-color: #ff6b6b;
+        }
+
+        /* Activity 3: Matching */
+        .matching-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 20px 0;
+        }
+
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .match-item {
+            padding: 15px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 3px solid transparent;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-align: center;
+        }
+
+        .match-item:hover {
+            background: #ffe6e6;
+            border-color: #ff6b6b;
+        }
+
+        .match-item.selected {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .match-item.correct {
+            background: #4caf50;
+            color: white;
+            border-color: #4caf50;
+        }
+
+        .color-swatch {
+            width: 40px;
+            height: 40px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-right: 10px;
+            border: 2px solid #999;
+            vertical-align: middle;
+        }
+
+        /* Activity 4: Word Spelling */
+        .spelling-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+        }
+
+        .spelling-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+            text-align: center;
+        }
+
+        .spelling-card .color-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            margin: 0 auto 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border: 2px solid #ddd;
+        }
+
+        .spelling-card input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ff6b6b;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1em;
+            text-align: center;
+        }
+
+        /* Activity 5: Multiple Choice */
+        .mc-question {
+            background: #f9f9f9;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .mc-color-box {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            margin: 15px auto;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            border: 2px solid #ddd;
+        }
+
+        .mc-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .option-btn {
+            padding: 12px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .option-btn:hover {
+            background: #ffe6e6;
+            border-color: #ff6b6b;
+        }
+
+        .option-btn.selected {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .option-btn.correct {
+            background: #4caf50;
+            color: white;
+            border-color: #4caf50;
+        }
+
+        .option-btn.wrong {
+            background: #ff5252;
+            color: white;
+            border-color: #ff5252;
+        }
+
+        /* Activity 6: Word Scramble */
+        .scramble-item {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .scramble-word {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #ff6b6b;
+            text-align: center;
+            margin: 15px 0;
+            letter-spacing: 3px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .scramble-input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ff6b6b;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1em;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .feedback {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: none;
+            font-size: 0.9em;
+        }
+
+        .feedback.show {
+            display: block;
+        }
+
+        .feedback.correct {
+            background: #c8e6c9;
+            color: #2e7d32;
+        }
+
+        .feedback.incorrect {
+            background: #ffcdd2;
+            color: #c62828;
+        }
+
+        button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: #ff5252;
+            transform: translateY(-2px);
+        }
+
+        .message {
+            text-align: center;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        .message.success {
+            background: #c8e6c9;
+            color: #2e7d32;
+        }
+
+        .message.info {
+            background: #ffe0b2;
+            color: #e65100;
+        }
+    </style>
 </head>
 <body>
+    <div class="container">
+        <h1>🎨 Learn Colors</h1>
+        <p class="subtitle">English for Kids</p>
+        
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('cards')">🎨 Cards</button>
+            <button class="tab-btn" onclick="showTab('spelling')">✍️ Spelling</button>
+            <button class="tab-btn" onclick="showTab('blanks')">🔲 Blanks</button>
+            <button class="tab-btn" onclick="showTab('matching')">🔗 Match</button>
+            <button class="tab-btn" onclick="showTab('multiple')">📋 Multiple Choice</button>
+            <button class="tab-btn" onclick="showTab('scramble')">🔀 Scramble</button>
+        </div>
 
-<header>
-  <div class="floaties">
-    <span style="top:10%; left:8%;">🌸</span>
-    <span style="top:20%; left:80%; animation-delay:1s;">🎀</span>
-    <span style="top:60%; left:15%; animation-delay:2s;">🦄</span>
-    <span style="top:70%; left:85%; animation-delay:0.5s;">💖</span>
-    <span style="top:5%; left:50%; animation-delay:1.5s;">🌈</span>
-    <span style="top:80%; left:50%; animation-delay:2.5s;">⭐</span>
-  </div>
-  <h1>🌷 My English Colors 🌷</h1>
-  <div class="subtitle">✨ Let's learn colors! ✨</div>
-  <br>
-  <div class="teacher-tag">👩‍🏫 Teacher: Salsabil Ben Abdelkhalek</div>
-</header>
+        <!-- Tab 1: Color Cards -->
+        <div id="cards" class="tab-content active">
+            <div class="message info">Click on the cards to see the color names!</div>
+            <div class="cards-grid" id="cardsGrid"></div>
+        </div>
 
-<!-- VOCABULARY -->
-<section>
-  <h2><span class="badge">📖</span>Vocabulary — Le vocabulaire</h2>
-  <p class="intro-text">Look at each color and say it out loud! 🗣️ Regarde chaque couleur et dis-la à voix haute !</p>
-  <div class="vocab-grid" id="vocabGrid"></div>
-</section>
+        <!-- Tab 2: Spelling -->
+        <div id="spelling" class="tab-content">
+            <div class="message info">Write the English word for each color</div>
+            <div class="spelling-grid" id="spellingGrid"></div>
+            <div style="text-align: center; margin-top: 30px;">
+                <button onclick="checkAllSpelling()">Check ✓</button>
+            </div>
+        </div>
 
-<!-- EXERCISE 1 : MATCHING -->
-<section>
-  <h2><span class="badge">1</span>Match the colors — Associe les couleurs</h2>
-  <p class="intro-text">Click an English word, then click its French translation. 🇬🇧 ↔ 🇫🇷</p>
-  <div class="match-columns">
-    <div class="match-col">
-      <h3>English 🇬🇧</h3>
-      <div id="matchEnglish"></div>
+        <!-- Tab 3: Fill in the Blanks (HARDER - NO HINTS) -->
+        <div id="blanks" class="tab-content">
+            <div class="message info">Complete the missing letters (No hints!)</div>
+            <div id="blanksContainer"></div>
+            <div style="text-align: center; margin-top: 30px;">
+                <button onclick="checkBlanks()">Check ✓</button>
+            </div>
+        </div>
+
+        <!-- Tab 4: Matching -->
+        <div id="matching" class="tab-content">
+            <div class="message info">Match color swatches with their English names</div>
+            <div class="matching-container">
+                <div class="column" id="leftColumn"></div>
+                <div class="column" id="rightColumn"></div>
+            </div>
+        </div>
+
+        <!-- Tab 5: Multiple Choice (NEW) -->
+        <div id="multiple" class="tab-content">
+            <div class="message info">Pick the correct color name</div>
+            <div id="mcContainer"></div>
+        </div>
+
+        <!-- Tab 6: Word Scramble (NEW) -->
+        <div id="scramble" class="tab-content">
+            <div class="message info">Unscramble the letters to make a color word</div>
+            <div id="scrambleContainer"></div>
+            <div style="text-align: center; margin-top: 30px;">
+                <button onclick="checkAllScramble()">Check ✓</button>
+            </div>
+        </div>
     </div>
-    <div class="match-col">
-      <h3>Français 🇫🇷</h3>
-      <div id="matchFrench"></div>
-    </div>
-  </div>
-  <div class="score-box" id="matchScore">Matched: 0 / 11</div>
-</section>
 
-<!-- EXERCISE 2 : MULTIPLE CHOICE -->
-<section>
-  <h2><span class="badge">2</span>Multiple Choice — Choix multiple</h2>
-  <p class="intro-text">Look at the color circle and choose the correct English word. Pick one of the 6 choices! 🎯</p>
-  <div id="mcqContainer"></div>
-  <button class="btn big-check" onclick="checkMCQ()">Check my answers ✅</button>
-  <div class="score-box" id="mcqScore"></div>
-</section>
+    <script>
+        const colors = [
+            { name: 'RED', hex: '#ff6b6b', rgb: 'rgb(255, 107, 107)' },
+            { name: 'BLUE', hex: '#4e7cff', rgb: 'rgb(78, 124, 255)' },
+            { name: 'YELLOW', hex: '#ffd93d', rgb: 'rgb(255, 217, 61)' },
+            { name: 'GREEN', hex: '#4caf50', rgb: 'rgb(76, 175, 80)' },
+            { name: 'ORANGE', hex: '#ff9f43', rgb: 'rgb(255, 159, 67)' },
+            { name: 'PURPLE', hex: '#9c27b0', rgb: 'rgb(156, 39, 176)' },
+            { name: 'PINK', hex: '#ec407a', rgb: 'rgb(236, 64, 122)' },
+            { name: 'BLACK', hex: '#222222', rgb: 'rgb(34, 34, 34)' },
+            { name: 'WHITE', hex: '#ffffff', rgb: 'rgb(255, 255, 255)' },
+            { name: 'BROWN', hex: '#8d6e63', rgb: 'rgb(141, 110, 99)' }
+        ];
 
-<!-- EXERCISE 3 : FILL IN THE BLANKS -->
-<section>
-  <h2><span class="badge">3</span>Fill in the blanks — Complète les phrases</h2>
-  <p class="intro-text">Choose the right color word to complete each sentence. 📝</p>
-  <div id="fillContainer"></div>
-  <button class="btn big-check" onclick="checkFill()">Check my answers ✅</button>
-  <div class="score-box" id="fillScore"></div>
-</section>
-
-<!-- EXERCISE 4 : TRUE OR FALSE -->
-<section>
-  <h2><span class="badge">4</span>True or False — Vrai ou Faux</h2>
-  <p class="intro-text">Is the sentence true or false? Click your answer! ✔️❌</p>
-  <div id="tfContainer"></div>
-  <button class="btn big-check" onclick="checkTF()">Check my answers ✅</button>
-  <div class="score-box" id="tfScore"></div>
-</section>
-
-<!-- EXERCISE 5 : PICK THE COLOR -->
-<section>
-  <h2><span class="badge">5</span>Pick the Color — Trouve la couleur</h2>
-  <p class="intro-text">Read the English word and click on the matching color circle (6 choices each time!). 🎨</p>
-  <div id="pickContainer"></div>
-  <div class="score-box" id="pickScore">Found: 0 / 8</div>
-</section>
-
-<!-- EXERCISE 6 : UNSCRAMBLE -->
-<section>
-  <h2><span class="badge">6</span>Unscramble the Word — Remets les lettres dans l'ordre</h2>
-  <p class="intro-text">Click the letters in the right order to spell the color word. 🔤</p>
-  <div id="scrambleContainer"></div>
-  <div class="score-box" id="scrambleScore">Solved: 0 / 6</div>
-</section>
-
-<section class="final-banner">
-  🎉 You are becoming an English color star! 🌟<br>
-  Tu deviens une star des couleurs en anglais !<br>
-  <div id="confetti-msg">Keep practicing every day, my little star! 💕 — Miss Salsabil</div>
-</section>
-
-<footer>
-  Made with 💖 for a super student, by Teacher Salsabil Ben Abdelkhalek
-</footer>
-
-<script>
-/* ============ DATA ============ */
-const colors = [
-  {en:"Red", fr:"Rouge", hex:"#ff4b4b"},
-  {en:"Blue", fr:"Bleu", hex:"#4b7bff"},
-  {en:"Yellow", fr:"Jaune", hex:"#ffd93d"},
-  {en:"Green", fr:"Vert", hex:"#4bd37b"},
-  {en:"Pink", fr:"Rose", hex:"#ff8fc7"},
-  {en:"Purple", fr:"Violet", hex:"#b47bff"},
-  {en:"Orange", fr:"Orange", hex:"#ff9f40"},
-  {en:"Black", fr:"Noir", hex:"#3a3a3a"},
-  {en:"White", fr:"Blanc", hex:"#f3f3f3"},
-  {en:"Brown", fr:"Marron", hex:"#a5682a"},
-  {en:"Grey", fr:"Gris", hex:"#b0b0b0"}
-];
-
-function shuffle(arr){
-  const a = [...arr];
-  for(let i=a.length-1;i>0;i--){
-    const j = Math.floor(Math.random()*(i+1));
-    [a[i],a[j]]=[a[j],a[i]];
-  }
-  return a;
-}
-
-/* ============ VOCAB GRID ============ */
-const vocabGrid = document.getElementById('vocabGrid');
-colors.forEach(c=>{
-  const div = document.createElement('div');
-  div.className='vocab-card';
-  div.innerHTML = `
-    <div class="swatch" style="background:${c.hex}"></div>
-    <div class="vocab-en">${c.en}</div>
-    <div class="vocab-fr">${c.fr}</div>
-  `;
-  vocabGrid.appendChild(div);
-});
-
-/* ============ EXERCISE 1: MATCHING ============ */
-const engOrder = shuffle(colors);
-const frOrder = shuffle(colors);
-let selectedEng = null, selectedFr = null, matchedCount = 0;
-
-const matchEngDiv = document.getElementById('matchEnglish');
-const matchFrDiv = document.getElementById('matchFrench');
-
-engOrder.forEach(c=>{
-  const b = document.createElement('button');
-  b.className='btn match-btn';
-  b.textContent = c.en;
-  b.dataset.en = c.en;
-  b.onclick = ()=>selectMatch('en', b, c.en);
-  matchEngDiv.appendChild(b);
-});
-frOrder.forEach(c=>{
-  const b = document.createElement('button');
-  b.className='btn match-btn';
-  b.textContent = c.fr;
-  b.dataset.fr = c.fr;
-  b.dataset.en = c.en;
-  b.onclick = ()=>selectMatch('fr', b, c.en);
-  matchFrDiv.appendChild(b);
-});
-
-function selectMatch(side, btn, enName){
-  if(btn.classList.contains('correct')) return;
-  if(side==='en'){
-    if(selectedEng) selectedEng.classList.remove('selected');
-    selectedEng = btn; btn.classList.add('selected');
-  } else {
-    if(selectedFr) selectedFr.classList.remove('selected');
-    selectedFr = btn; btn.classList.add('selected');
-  }
-  if(selectedEng && selectedFr){
-    const engVal = selectedEng.dataset.en;
-    const frVal = selectedFr.dataset.en;
-    if(engVal === frVal){
-      selectedEng.classList.remove('selected');
-      selectedFr.classList.remove('selected');
-      selectedEng.classList.add('correct');
-      selectedFr.classList.add('correct');
-      matchedCount++;
-      document.getElementById('matchScore').textContent = `Matched: ${matchedCount} / 11 ${matchedCount===11 ? '🎉 Bravo!!':''}`;
-    } else {
-      selectedEng.classList.add('wrong');
-      selectedFr.classList.add('wrong');
-      setTimeout(()=>{
-        selectedEng.classList.remove('wrong','selected');
-        selectedFr.classList.remove('wrong','selected');
-      },600);
-    }
-    selectedEng = null; selectedFr = null;
-  }
-}
-
-/* ============ EXERCISE 2: MULTIPLE CHOICE ============ */
-const mcqQuestions = shuffle(colors).slice(0,8).map(c=>{
-  let opts = shuffle(colors.filter(x=>x.en!==c.en)).slice(0,5).map(x=>x.en);
-  opts.push(c.en);
-  opts = shuffle(opts);
-  return {hex:c.hex, answer:c.en, options:opts};
-});
-const mcqContainer = document.getElementById('mcqContainer');
-mcqQuestions.forEach((q,i)=>{
-  const block = document.createElement('div');
-  block.className='item-block';
-  block.innerHTML = `<span class="item-number">${i+1}</span>What color is this? 
-    <div class="swatch" style="background:${q.hex}; display:inline-block; vertical-align:middle;"></div>
-    <div class="options-row" id="mcq-${i}"></div>
-    <div class="feedback" id="mcq-fb-${i}"></div>`;
-  mcqContainer.appendChild(block);
-  const row = block.querySelector(`#mcq-${i}`);
-  q.options.forEach(opt=>{
-    const b = document.createElement('button');
-    b.className='btn';
-    b.textContent = opt;
-    b.onclick = ()=>{
-      row.querySelectorAll('button').forEach(x=>x.classList.remove('selected'));
-      b.classList.add('selected');
-      b.dataset.chosen = "1";
-      row.dataset.answer = opt;
-    };
-    row.appendChild(b);
-  });
-});
-function checkMCQ(){
-  let score = 0;
-  mcqQuestions.forEach((q,i)=>{
-    const row = document.getElementById(`mcq-${i}`);
-    const fb = document.getElementById(`mcq-fb-${i}`);
-    const chosen = row.dataset.answer;
-    row.querySelectorAll('button').forEach(b=>{
-      if(b.textContent === q.answer) b.classList.add('correct');
-      else if(b.textContent===chosen) b.classList.add('wrong');
-    });
-    if(chosen === q.answer){ score++; fb.textContent="Yes! Well done 🌸"; fb.className="feedback ok"; }
-    else { fb.textContent = chosen ? `Not quite — it's ${q.answer} 💕` : "Pick an answer first!"; fb.className="feedback no"; }
-  });
-  document.getElementById('mcqScore').textContent = `Score: ${score} / 8 ${score===8?'🌟 Perfect!':''}`;
-}
-
-/* ============ EXERCISE 3: FILL IN THE BLANKS ============ */
-const fillData = [
-  {sentence:"The strawberry is ___.", answer:"Red"},
-  {sentence:"The sky is ___.", answer:"Blue"},
-  {sentence:"The banana is ___.", answer:"Yellow"},
-  {sentence:"The grass is ___.", answer:"Green"},
-  {sentence:"My favorite flower is ___.", answer:"Pink"},
-  {sentence:"The night sky is ___.", answer:"Black"},
-  {sentence:"Snow is ___.", answer:"White"},
-  {sentence:"An orange fruit is the color ___.", answer:"Orange"}
-];
-const fillContainer = document.getElementById('fillContainer');
-const allColorNames = colors.map(c=>c.en);
-fillData.forEach((f,i)=>{
-  const block = document.createElement('div');
-  block.className='item-block';
-  const parts = f.sentence.split('___');
-  block.innerHTML = `<span class="item-number">${i+1}</span><span class="sentence">${parts[0]}</span>
-    <select class="blank-select" id="fill-${i}">
-      <option value="">-- choose --</option>
-      ${shuffle(allColorNames).map(c=>`<option value="${c}">${c}</option>`).join('')}
-    </select>
-    <span class="sentence">${parts[1]}</span>
-    <div class="feedback" id="fill-fb-${i}"></div>`;
-  fillContainer.appendChild(block);
-});
-function checkFill(){
-  let score = 0;
-  fillData.forEach((f,i)=>{
-    const sel = document.getElementById(`fill-${i}`);
-    const fb = document.getElementById(`fill-fb-${i}`);
-    if(sel.value === f.answer){
-      score++; fb.textContent="Correct! 🌸"; fb.className="feedback ok";
-    } else {
-      fb.textContent = sel.value ? `Almost — it's ${f.answer} 💕` : "Choose a word!";
-      fb.className="feedback no";
-    }
-  });
-  document.getElementById('fillScore').textContent = `Score: ${score} / 8 ${score===8?'🌟 Amazing!':''}`;
-}
-
-/* ============ EXERCISE 4: TRUE OR FALSE ============ */
-const tfData = [
-  {text:"'Rouge' means 'Red' in English.", answer:true},
-  {text:"'Bleu' means 'Yellow' in English.", answer:false},
-  {text:"'Vert' means 'Green' in English.", answer:true},
-  {text:"'Blanc' means 'Black' in English.", answer:false},
-  {text:"'Rose' means 'Pink' in English.", answer:true},
-  {text:"'Jaune' means 'Purple' in English.", answer:false},
-  {text:"'Gris' means 'Grey' in English.", answer:true},
-  {text:"'Marron' means 'Orange' in English.", answer:false}
-];
-const tfContainer = document.getElementById('tfContainer');
-tfData.forEach((t,i)=>{
-  const block = document.createElement('div');
-  block.className='item-block';
-  block.innerHTML = `<span class="item-number">${i+1}</span><span class="sentence">${t.text}</span>
-    <div class="options-row" id="tf-${i}">
-      <button class="btn" data-val="true">True ✔️</button>
-      <button class="btn" data-val="false">False ❌</button>
-    </div>
-    <div class="feedback" id="tf-fb-${i}"></div>`;
-  tfContainer.appendChild(block);
-  const row = block.querySelector(`#tf-${i}`);
-  row.querySelectorAll('button').forEach(b=>{
-    b.onclick = ()=>{
-      row.querySelectorAll('button').forEach(x=>x.classList.remove('selected'));
-      b.classList.add('selected');
-      row.dataset.answer = b.dataset.val;
-    };
-  });
-});
-function checkTF(){
-  let score = 0;
-  tfData.forEach((t,i)=>{
-    const row = document.getElementById(`tf-${i}`);
-    const fb = document.getElementById(`tf-fb-${i}`);
-    const chosen = row.dataset.answer;
-    const correctVal = String(t.answer);
-    row.querySelectorAll('button').forEach(b=>{
-      if(b.dataset.val === correctVal) b.classList.add('correct');
-      else if(b.dataset.val === chosen) b.classList.add('wrong');
-    });
-    if(chosen === correctVal){ score++; fb.textContent="Great job! 🌸"; fb.className="feedback ok"; }
-    else { fb.textContent = chosen? "Not quite, try to remember! 💕" : "Pick True or False!"; fb.className="feedback no"; }
-  });
-  document.getElementById('tfScore').textContent = `Score: ${score} / 8 ${score===8?'🌟 Superstar!':''}`;
-}
-
-/* ============ EXERCISE 5: PICK THE COLOR ============ */
-const pickWords = shuffle(colors).slice(0,8);
-let pickFound = 0;
-const pickContainer = document.getElementById('pickContainer');
-pickWords.forEach((w,i)=>{
-  let opts = shuffle(colors.filter(x=>x.en!==w.en)).slice(0,5);
-  opts.push(w);
-  opts = shuffle(opts);
-  const block = document.createElement('div');
-  block.className='item-block';
-  block.innerHTML = `<span class="item-number">${i+1}</span>Find: <b>${w.en}</b>
-    <div class="options-row" id="pick-${i}"></div>`;
-  pickContainer.appendChild(block);
-  const row = block.querySelector(`#pick-${i}`);
-  opts.forEach(o=>{
-    const b = document.createElement('button');
-    b.className='swatch-btn';
-    b.style.background = o.hex;
-    b.onclick = ()=>{
-      if(row.dataset.done) return;
-      if(o.en === w.en){
-        b.classList.add('correct');
-        row.dataset.done = "1";
-        pickFound++;
-        document.getElementById('pickScore').textContent = `Found: ${pickFound} / 8 ${pickFound===8?'🎉 Yay!':''}`;
-      } else {
-        b.classList.add('wrong');
-        setTimeout(()=>b.classList.remove('wrong'),500);
-      }
-    };
-    row.appendChild(b);
-  });
-});
-
-/* ============ EXERCISE 6: UNSCRAMBLE ============ */
-const scrambleWords = shuffle(colors).slice(0,6);
-let scrambleSolved = 0;
-const scrambleContainer = document.getElementById('scrambleContainer');
-const scrambleState = {};
-scrambleWords.forEach((w,i)=>{
-  const letters = shuffle(w.en.toUpperCase().split(''));
-  const block = document.createElement('div');
-  block.className='item-block';
-  block.innerHTML = `<span class="item-number">${i+1}</span>Hint (French): <b>${w.fr}</b>
-    <div class="scramble-answer" id="ans-${i}"></div>
-    <div class="scramble-letters" id="letters-${i}"></div>
-    <div class="feedback" id="scr-fb-${i}"></div>
-    <button class="btn" onclick="resetScramble(${i})">Reset 🔄</button>`;
-  scrambleContainer.appendChild(block);
-  buildScramble(i, letters, w.en.toUpperCase());
-});
-
-function buildScramble(i, letters, answer){
-  scrambleState[i] = {letters:[...letters], answer, built:[]};
-  renderScramble(i);
-}
-function renderScramble(i){
-  const st = scrambleState[i];
-  const lettersDiv = document.getElementById(`letters-${i}`);
-  const ansDiv = document.getElementById(`ans-${i}`);
-  lettersDiv.innerHTML='';
-  ansDiv.innerHTML='';
-  st.built.forEach(ch=>{
-    const span = document.createElement('span');
-    span.className='letter-tile';
-    span.style.cursor='default';
-    span.textContent = ch;
-    ansDiv.appendChild(span);
-  });
-  st.letters.forEach((ch, idx)=>{
-    const b = document.createElement('button');
-    b.className='letter-tile';
-    b.textContent = ch;
-    b.onclick = ()=>{
-      st.built.push(ch);
-      st.letters.splice(idx,1);
-      renderScramble(i);
-      if(st.built.length === st.answer.length){
-        const fb = document.getElementById(`scr-fb-${i}`);
-        if(st.built.join('') === st.answer){
-          fb.textContent="Correct! 🌸 Bravo!";
-          fb.className="feedback ok";
-          if(!st.done){ st.done = true; scrambleSolved++; document.getElementById('scrambleScore').textContent = `Solved: ${scrambleSolved} / 6 ${scrambleSolved===6?'🎉 Champion!':''}`; }
-        } else {
-          fb.textContent="Oops, try again! Click Reset 🔄";
-          fb.className="feedback no";
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
         }
-      }
-    };
-    lettersDiv.appendChild(b);
-  });
-}
-function resetScramble(i){
-  const st = scrambleState[i];
-  const full = [...st.built, ...st.letters];
-  st.letters = shuffle(full);
-  st.built = [];
-  st.done = false;
-  document.getElementById(`scr-fb-${i}`).textContent='';
-  renderScramble(i);
-}
-</script>
+
+        // Tab 1: Color Cards
+        function initCards() {
+            const grid = document.getElementById('cardsGrid');
+            grid.innerHTML = '';
+            colors.forEach((c, idx) => {
+                const card = document.createElement('div');
+                card.className = 'color-card';
+                card.style.backgroundColor = c.hex;
+                
+                if (c.name === 'WHITE') {
+                    card.style.color = '#333';
+                    card.style.textShadow = 'none';
+                }
+                
+                card.innerHTML = `<div class="color-name">${c.name}</div>`;
+                card.onclick = () => card.classList.toggle('flipped');
+                grid.appendChild(card);
+            });
+        }
+
+        // Tab 2: Spelling
+        function initSpelling() {
+            const grid = document.getElementById('spellingGrid');
+            grid.innerHTML = '';
+            colors.forEach((c, idx) => {
+                const card = document.createElement('div');
+                card.className = 'spelling-card';
+                card.innerHTML = `
+                    <div class="color-box" style="background-color: ${c.hex}; border: ${c.name === 'WHITE' ? '2px solid #999' : '2px solid #ddd'};"></div>
+                    <input type="text" id="spell-${idx}" placeholder="Type here" maxlength="12">
+                    <div class="feedback" id="feedback-${idx}"></div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function checkAllSpelling() {
+            let allCorrect = true;
+            colors.forEach((c, idx) => {
+                const input = document.getElementById(`spell-${idx}`);
+                const feedback = document.getElementById(`feedback-${idx}`);
+                const value = input.value.trim().toUpperCase();
+                
+                if (value === c.name) {
+                    feedback.textContent = '✓ Correct!';
+                    feedback.className = 'feedback show correct';
+                    input.style.borderColor = '#4caf50';
+                } else {
+                    feedback.textContent = `✗ Answer: ${c.name}`;
+                    feedback.className = 'feedback show incorrect';
+                    input.style.borderColor = '#f44336';
+                    allCorrect = false;
+                }
+            });
+        }
+
+        // Tab 3: Fill in the blanks (HARDER - NO HINTS)
+        function initBlanks() {
+            const container = document.getElementById('blanksContainer');
+            container.innerHTML = '';
+            
+            const blanksExercises = [
+                { text: 'R_D', answer: 'E' },
+                { text: 'BL_E', answer: 'U' },
+                { text: 'YEL_OW', answer: 'L' },
+                { text: 'GR_EN', answer: 'E' },
+                { text: 'OR_NGE', answer: 'A' },
+                { text: 'PURP_E', answer: 'L' },
+                { text: 'PI_K', answer: 'N' },
+                { text: '_LACK', answer: 'B' },
+                { text: 'WH_TE', answer: 'I' },
+                { text: 'BR_WN', answer: 'O' }
+            ];
+
+            blanksExercises.forEach((ex, idx) => {
+                const item = document.createElement('div');
+                item.className = 'exercise-item';
+                item.innerHTML = `
+                    <div class="blank-text">${ex.text}</div>
+                    <div style="text-align: center;">
+                        <input type="text" id="blank-${idx}" maxlength="1" placeholder="?" style="width: 50px;">
+                    </div>
+                    <div id="blank-feedback-${idx}"></div>
+                `;
+                container.appendChild(item);
+            });
+
+            window.blanksExercises = blanksExercises;
+        }
+
+        function checkBlanks() {
+            window.blanksExercises.forEach((ex, idx) => {
+                const input = document.getElementById(`blank-${idx}`);
+                const feedback = document.getElementById(`blank-feedback-${idx}`);
+                const value = input.value.trim().toUpperCase();
+                
+                if (value === ex.answer) {
+                    feedback.textContent = '✓ Correct!';
+                    feedback.style.color = '#2e7d32';
+                    feedback.style.fontWeight = 'bold';
+                    input.style.borderColor = '#4caf50';
+                } else {
+                    feedback.textContent = `✗ Answer: ${ex.answer}`;
+                    feedback.style.color = '#c62828';
+                    feedback.style.fontWeight = 'bold';
+                    input.style.borderColor = '#f44336';
+                }
+            });
+        }
+
+        // Tab 4: Matching
+        function initMatching() {
+            const leftCol = document.getElementById('leftColumn');
+            const rightCol = document.getElementById('rightColumn');
+            leftCol.innerHTML = '';
+            rightCol.innerHTML = '';
+
+            colors.forEach((c, idx) => {
+                const leftItem = document.createElement('div');
+                leftItem.className = 'match-item';
+                leftItem.innerHTML = `<span class="color-swatch" style="background-color: ${c.hex}; border: ${c.name === 'WHITE' ? '2px solid #999' : '2px solid #ddd'};"></span>`;
+                leftItem.dataset.index = idx;
+                leftItem.onclick = () => selectMatchItem(leftItem, rightCol);
+                leftCol.appendChild(leftItem);
+            });
+
+            const shuffled = [...colors].sort(() => Math.random() - 0.5);
+            shuffled.forEach((c, idx) => {
+                const rightItem = document.createElement('div');
+                rightItem.className = 'match-item';
+                rightItem.textContent = c.name;
+                rightItem.dataset.index = colors.findIndex(x => x.name === c.name);
+                rightItem.onclick = () => selectMatchItem(rightItem, leftCol);
+                rightCol.appendChild(rightItem);
+            });
+
+            window.selectedMatch = null;
+        }
+
+        function selectMatchItem(item, otherCol) {
+            if (window.selectedMatch === null) {
+                window.selectedMatch = item;
+                item.classList.add('selected');
+            } else {
+                if (window.selectedMatch.dataset.index === item.dataset.index) {
+                    window.selectedMatch.classList.add('correct');
+                    item.classList.add('correct');
+                    window.selectedMatch.onclick = null;
+                    item.onclick = null;
+                } else {
+                    window.selectedMatch.classList.remove('selected');
+                }
+                window.selectedMatch = null;
+            }
+        }
+
+        // Tab 5: Multiple Choice (NEW)
+        function initMultipleChoice() {
+            const container = document.getElementById('mcContainer');
+            container.innerHTML = '';
+
+            colors.forEach((c, idx) => {
+                // Get 3 random wrong answers
+                const wrongAnswers = colors
+                    .filter(x => x.name !== c.name)
+                    .sort(() => Math.random() - 0.5)
+                    .slice(0, 3);
+                
+                const options = [c, ...wrongAnswers].sort(() => Math.random() - 0.5);
+
+                const item = document.createElement('div');
+                item.className = 'mc-question';
+                item.innerHTML = `
+                    <div class="mc-color-box" style="background-color: ${c.hex}; border: ${c.name === 'WHITE' ? '2px solid #999' : '2px solid #ddd'};"></div>
+                    <div class="mc-options" id="options-${idx}"></div>
+                `;
+                container.appendChild(item);
+
+                const optionsDiv = item.querySelector(`#options-${idx}`);
+                options.forEach((opt, optIdx) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn';
+                    btn.textContent = opt.name;
+                    btn.onclick = () => checkMultipleChoice(btn, opt.name === c.name, optIdx, idx, options.length);
+                    optionsDiv.appendChild(btn);
+                });
+            });
+        }
+
+        function checkMultipleChoice(btn, isCorrect, optIdx, qIdx, totalOpts) {
+            const optionsDiv = document.getElementById(`options-${qIdx}`);
+            const buttons = optionsDiv.querySelectorAll('button');
+            
+            buttons.forEach(b => b.style.pointerEvents = 'none');
+
+            if (isCorrect) {
+                btn.classList.add('correct');
+            } else {
+                btn.classList.add('wrong');
+                buttons.forEach(b => {
+                    if (b.textContent === colors[qIdx].name) {
+                        b.classList.add('correct');
+                    }
+                });
+            }
+        }
+
+        // Tab 6: Word Scramble (NEW)
+        function initWordScramble() {
+            const container = document.getElementById('scrambleContainer');
+            container.innerHTML = '';
+
+            colors.forEach((c, idx) => {
+                const scrambled = c.name.split('').sort(() => Math.random() - 0.5).join('');
+                
+                const item = document.createElement('div');
+                item.className = 'scramble-item';
+                item.innerHTML = `
+                    <div class="scramble-word">${scrambled}</div>
+                    <input type="text" id="scramble-${idx}" placeholder="Type the color" maxlength="${c.name.length}">
+                    <div class="feedback" id="scramble-feedback-${idx}"></div>
+                `;
+                container.appendChild(item);
+            });
+
+            window.scrambleColors = colors;
+        }
+
+        function checkAllScramble() {
+            window.scrambleColors.forEach((c, idx) => {
+                const input = document.getElementById(`scramble-${idx}`);
+                const feedback = document.getElementById(`scramble-feedback-${idx}`);
+                const value = input.value.trim().toUpperCase();
+                
+                if (value === c.name) {
+                    feedback.textContent = '✓ Correct!';
+                    feedback.className = 'feedback show correct';
+                    input.style.borderColor = '#4caf50';
+                } else {
+                    feedback.textContent = `✗ Answer: ${c.name}`;
+                    feedback.className = 'feedback show incorrect';
+                    input.style.borderColor = '#f44336';
+                }
+            });
+        }
+
+        // Initialize on load
+        window.onload = () => {
+            initCards();
+            initSpelling();
+            initBlanks();
+            initMatching();
+            initMultipleChoice();
+            initWordScramble();
+        };
+    </script>
 </body>
 </html>
